@@ -74,7 +74,7 @@ color: black;
    background-color: black;
    border: 1px solid transparent;
    color: white; 
-}`,Bv=({toggle:c})=>P.jsxs(Cv,{children:[P.jsx("div",{className:"image",children:P.jsx("img",{src:"/images/dice.png",alt:""})}),P.jsxs("div",{className:"content",children:[P.jsx("h1",{children:"Dice Game"}),P.jsx(or,{onClick:c,children:"Play Now"})]})]}),Cv=Gl.div`
+}`,Bv=({toggle:c})=>P.jsxs(Cv,{children:[P.jsx("div",{className:"image",children:P.jsx("img",{src:"/Dice-Game/images/dice.png",alt:"dice"})}),P.jsxs("div",{className:"content",children:[P.jsx("h1",{children:"Dice Game"}),P.jsx(or,{onClick:c,children:"Play Now"})]})]}),Cv=Gl.div`
 max-width: 1080px;
 display: flex;
 margin: 0 auto; 
@@ -123,7 +123,7 @@ font-weight: 700;
 background-color: ${c=>c.isSelected?"black":"white"};
 color: ${c=>c.isSelected?"white":"black"};
 cursor: pointer;
-`,Qv=({roleDice:c,currentDice:s})=>P.jsxs(Zv,{children:[P.jsx("div",{className:"dice",onClick:c,children:P.jsx("img",{src:`/images/dices/dice_${s}.png`,alt:"dice 1"})}),P.jsx("p",{children:"Click on dice to roll"})]}),Zv=Gl.div`
+`,Qv=({roleDice:c,currentDice:s})=>P.jsxs(Zv,{children:[P.jsx("div",{className:"dice",onClick:c,children:P.jsx("img",{src:`/Dice-Game/images/dices/dice_${s}.png`,alt:"dice 1"})}),P.jsx("p",{children:"Click on dice to roll"})]}),Zv=Gl.div`
 margin-top: 48px;
 display: flex;
 flex-direction: column;
