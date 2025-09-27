@@ -4,7 +4,7 @@ const RoleDice = ({roleDice, currentDice}) => {
   return (
     <DiceContainer>
       <div className="dice" onClick={roleDice}>
-        <img src={`/images/dices/dice_${currentDice}.png`} alt="dice 1" />
+        <img src={`/Dice-Game/images/dices/dice_${currentDice}.png`} alt="dice 1" />
       </div>
       <p>Click on dice to roll</p>
     </DiceContainer>

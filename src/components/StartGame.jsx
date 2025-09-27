@@ -3,7 +3,7 @@ import { Button } from '../styled/Button';
 const StartGame = ({ toggle }) => {
   return (
     <Container>
-      <div className='image'><img src="/images/dice.png" alt="" /></div>
+      <div className='image'><img src="/Dice-Game/images/dice.png" alt="dice" /></div>
       <div className='content'>
         <h1>Dice Game</h1>
         <Button
